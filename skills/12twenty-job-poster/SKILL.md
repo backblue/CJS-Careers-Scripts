@@ -18,12 +18,15 @@ Prepare source listings in parallel; create and approve postings sequentially in
 
 ## Browser workflow
 
+- Default to the built-in browser. If the user requests Chrome or the built-in browser is unavailable, use the following Chrome path.
+- Try the connected Chrome browser surface (`chrome` / `@Chrome`) first. If the browser tool reports `Browser is not available: chrome` or cannot reach the user's Chrome profile, use the installed **Google Chrome** app through the computer-use tool (`cua.getApp("Google Chrome")`). Inspect Chrome's visible tabs and use the app's accessible controls for navigation and login. Keep the source and 12twenty open in separate Chrome tabs.
+- When using Chrome, reuse the signed-in tab or use Chrome's saved autofill on the verified 12twenty login page. Submit with **Admin Log In** when Chrome has filled the form and verify the admin dashboard opens. Keep credentials in Chrome and hand off if autofill requires a manual step.
 - Reuse the existing 12twenty tab at https://columbiajournalism.admin.12twenty.com/jobPostings#/jobPostings/index?viewId=1&tab=all .
-- Return through **OCI and Job Listings** in the left sidebar, then click **Post a Job**.
+- Return through **OCI and Job Listings** in the left sidebar. Complete the all-status duplicate check before clicking **Post a Job**.
 - Read source listings in a separate tab. Use available browser tools and follow their operating instructions.
 - Reuse the browser's existing authenticated 12twenty session. Before opening a login page or asking the user to sign in, inspect available tabs for an already signed-in Columbia Journalism 12twenty page and reuse it.
 - If the current tab shows a login page, check other available 12twenty tabs before concluding that login is required. A stale login tab is not evidence that all tabs are signed out.
-- Ask the user to sign in only when no authenticated session is available. Let the user handle login themselves; keep the login page available for the handoff.
+- Ask the user to sign in when no authenticated session is available and any applicable Chrome autofill step has failed or requires user action. Keep the login page open for the handoff.
 - After the user reports that they are logged in, refresh the tab inventory and select the authenticated tab, which may differ from the original login tab. Verify the signed-in page and resume the pending posting without restarting completed work.
 - Do not store passwords, authentication codes, cookies, or session tokens in the skill or supporting files; rely on the browser's saved session.
 
@@ -101,12 +104,13 @@ Even if none fits perfectly, choose the closest defensible **Journalism -** opti
 
 - Skip repeated links within the batch.
 - During source review, skip listings that require applicants to hold or pursue an MBA (Master of Business Administration). Record **MBA required** as the reason in the final report and continue with the next listing. Keep listings eligible when an MBA is preferred or offered as one of several acceptable qualifications.
-- Before creating a posting, check existing postings for the same application URL or source job ID.
-- Do not treat identical titles with different locations or source IDs as automatic duplicates.
+- Before opening **Post a Job**, go to **OCI and Job Listings** and clear the default **Job Status** filter, which can be limited to **Approved, Application Open**. Verify the search covers every status. If the UI requires a status selection or uses separate views, search each status or view, including drafts, pending, closed, expired, and inactive postings where available.
+- Use the title and employer to find candidates, checking all result pages. Search by application URL or source job ID directly when supported. Open plausible matches and compare the external application URL or the source platform and job ID, such as Interfolio `197875`. Ignore tracking parameters only when they do not identify the listing.
+- If the URL or source-platform job ID matches, skip the listing and report the existing posting's status and 12twenty URL if available. A title match alone is insufficient. If a required status cannot be checked or a plausible match cannot be verified, mark the duplicate check unresolved, pause that listing, and continue with the rest of the batch.
 - Skip and report expired or explicitly closed listings.
 - Report inaccessible listings as inaccessible; do not assume they expired.
 - Leave missing salary, start date, and other optional information blank.
-- Pause an affected listing only for unresolved required information or conflicting details. Continue with other listings when possible.
+- Pause an affected listing for an unresolved duplicate check, missing required information, or conflicting details. Continue with other listings when possible.
 - Track each link’s status, source ID when available, and verified saved posting URL throughout the batch to prevent duplicates and support an accurate report.
 
 ## Approval and verification
