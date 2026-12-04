@@ -100,6 +100,7 @@ Even if none fits perfectly, choose the closest defensible **Journalism -** opti
 ## Duplicates and exceptions
 
 - Skip repeated links within the batch.
+- During source review, skip listings that require applicants to hold or pursue an MBA (Master of Business Administration). Record **MBA required** as the reason in the final report and continue with the next listing. Keep listings eligible when an MBA is preferred or offered as one of several acceptable qualifications.
 - Before creating a posting, check existing postings for the same application URL or source job ID.
 - Do not treat identical titles with different locations or source IDs as automatic duplicates.
 - Skip and report expired or explicitly closed listings.
